@@ -1,0 +1,58 @@
+:root {
+  --paper: #F5F1E8;
+  --paper-dark: #ECE5D3;
+  --ink: #1E2A44;
+  --ink-soft: #44526E;
+  --green: #2F6A4F;
+  --green-dark: #204A38;
+  --red: #A83232;
+  --gold: #B8862E;
+  --rule: #CFC7B8;
+  --white: #FFFDF8;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  height: 100%;
+  margin: 0;
+}
+
+body {
+  font-family: "Inter", system-ui, sans-serif;
+  background: var(--paper);
+  color: var(--ink);
+}
+
+.tlb-root {
+  min-height: 100%;
+  background-image: linear-gradient(var(--rule) 1px, transparent 1px);
+  background-size: 100% 2.1em;
+  background-position: 0 7.4em;
+}
+
+.tlb-display {
+  font-family: "Roboto Slab", serif;
+}
+
+.tlb-mono {
+  font-family: "IBM Plex Mono", monospace;
+  font-variant-numeric: tabular-nums;
+}
+
+a {
+  text-decoration: underline;
+}
+
+button {
+  font-family: inherit;
+}
+
+button:focus-visible {
+  outline: 2px solid var(--gold);
+  outline-offset: 2px;
+}
